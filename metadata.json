@@ -1,0 +1,6 @@
+{
+  "name": "AI Travel Planner",
+  "description": "A beautiful, premium AI-powered Travel Planner to design custom itineraries, track budgets, check weather, and pack smart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
